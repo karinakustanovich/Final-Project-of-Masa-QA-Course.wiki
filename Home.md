@@ -11,7 +11,7 @@ Welcome to the Final-Project-of-Masa-QA-Course wiki!
 
 ## Detailed decomposition:
 
-List of functions and components is presented: Decomposition page
+List of functions and components is presented: [Decomposition page](https://github.com/karinakustanovich/Final-Project-of-Masa-QA-Course/wiki/Decomposition-page)
 
 ## Types of testing:
 
