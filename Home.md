@@ -19,9 +19,9 @@ List of functions and components is presented: Decomposition page
 * GUI (Security in genuine bank website)
 * Compatibility
 
-## Test Case Examples: 
-## Test Checklist:
-## Bugs Examples:
-## Executed test plan: 
+## Test Case Examples: [Test case Examples](https://github.com/karinakustanovich/Final-Project-of-Masa-QA-Course/wiki/Test-case-examples)
+## Test Checklist: [Checklist](https://github.com/karinakustanovich/Final-Project-of-Masa-QA-Course/wiki/Test-Checklist)
+## Bugs Examples: [Bugs in Jira](https://github.com/karinakustanovich/Final-Project-of-Masa-QA-Course/wiki/Bugs-Examples)
+## Executed test plan: [Test plan](https://github.com/karinakustanovich/Final-Project-of-Masa-QA-Course/wiki/Executed-test-plan)
 
 
