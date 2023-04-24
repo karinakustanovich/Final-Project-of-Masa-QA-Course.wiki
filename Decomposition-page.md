@@ -143,3 +143,76 @@
 
 ![image](https://user-images.githubusercontent.com/99758112/234020577-c500aa73-76ef-42f5-9ec1-708fe3e0d8fe.png)
 
+* Check message display.
+* Checking the drop-down list of organizations and correct switching between them.
+
+## Section “Invite friends”:
+* Checking the correct display of information, pictures and icons.
+* Checking the transition on the link “More about the promotion”.
+* Checking the correct copying of the link by clicking the "Copy link" button.
+* Checking the transition and opening on the icons of social networks.
+* Checking tooltips
+* Checking the copying of links by the “Recommend” button
+* Checking the transition on the link “More about the promotion”
+
+## Section “YARKO”:
+* Checking the presence and display of the header, checking the transition to the site of the bonus program through it.
+* Checking the display and opening of full information on the subsections “Reimbursable transactions” and “Bonus transactions”, by clicking on the links “”Show all”.
+* Checking the display of correct information on operations.
+* Checking the correct information on the number of bonuses on the balance sheet.
+* Checking the opening of a pop-up window when clicking “Reimburse with bonuses” - checking the amounts, details of the operation, checking the tooltip, checking the reimbursement with bonuses when clicking the “Confirm” button, checking the closing of the window by clicking the “Close” button
+* Checking the opening in an additional window of details when clicking on the operation in “Returned transactions” - checking copying and creating a new transaction with autofill when clicking the “Repeat” button, checking the creation of a PDF file with a payment order when clicking on the “PDF/Print” button, verification of sending a payment order to Email when you click the “To email” button
+* Checking the opening in an additional statement window when clicking “Bonus Operations” - checking the lines of the period and calendar, checking the formation when clicking on the periods ““Yesterday/Last week/Last month/Today/Current week/Current month/From the beginning of last month to today” , checking the pressing of the “Advanced filter” button and opening additional settings, checking the “Search” line, checking the labeling of the radiobuttons “Partner/Operation details/Amount/Debits/Credits”, checking tooltips, checking the lines “Amount”, checking the reflection on the button “Get ”, checking the download of information on the pop-up list of the “Export” button in PDF / Excel format, checking the output of the statement for printing when clicking on the “Printer” icon, checking the correct display of information in the statement.
+* Checking the basement - going to the site of the bonus program “Bright”, displaying information and pictures, closing information by clicking on the “Cross”.
+
+## Section “TRAVEL”:
+* Checking the presence and display of the header, checking the transition to the site of the bonus program through it.
+* Checking the display and opening of full information on the subsections “Reimbursable operations” and “Miles operations”, by clicking on the links “”Show all”.
+* Checking the display of correct information on operations.
+* Checking the correct information on the number of bonuses on the balance.
+* Checking the opening of a pop-up window when clicking “Refund with miles” - checking the amounts, details of the operation, checking the tooltip, checking the reimbursement with bonuses when clicking the “Confirm” button, checking the closing of the window by clicking the “Close” button
+* Checking the opening in an additional window of details when clicking on the operation in “Returned transactions” - checking copying and creating a new transaction with autofill when clicking the “Repeat” button, checking the creation of a PDF file with a payment order when clicking on the “PDF/Print” button, verification of sending a payment order to Email when you click the “To email” button
+* Checking the opening in an additional statement window when clicking “Mile operations” - checking the period and calendar lines, checking the formation when clicking on the periods ““Yesterday/Last week/Last month/Today/Current week/Current month/From the beginning of last month to today” , checking the pressing of the “Advanced filter” button and opening additional settings, checking the “Search” line, checking the labeling of the radio buttons “Partner/Operation details/Amount/Debits/Credits”, checking tooltips, checking the lines “Amount”, checking the reflection on the button “Get ”, checking the download of information on the pop-up list of the “Export” button in PDF / Excel format, checking the output of the statement for printing when clicking on the “Printer” icon, checking the correct display of information in the statement.
+
+## Section “Settings”:
+1. Subsection “User settings”:
+* Checking the “Avatars” tab: checking the transition, the presence and display of an informational message, checking the “Welcome” line, checking the display of possible avatar icons and the possibility of changing them, checking whether the message and profile settings have been changed after pressing the “Save” button
+* Checking the “Social Networks” tab: checking the transition, checking the display of information, checking the radio button “Vkontakte” and opening the transition to the social network after switching it.
+* Checking the “Change password” tab: checking the transition, checking the lines “Current password”, “New password”, “Repeat password”, checking tooltips, checking the mandatory filling of lines, checking changing the password after clicking the “Change password” button.
+* Checking the “Change Login” tab: checking the transition, checking autocompletion and correctness of displaying information in the “Current Login” line, checking the “New Login” line, checking tooltips, checking autocompletion and correctness of the information in the “Current Password” line, checking whether the lines are mandatory, checking login changes after clicking the “Change login” button
+* Checking the “Change E-mail” tab: checking the transition, checking the presence and correct display of the informational message, checking the autocomplete and correctness of the line information with the current email, checking the “E-Mail” line, checking the change of the Email after clicking the “Save” button
+* Checking the “Login and Confirmation” section: checking the transition, checking the display of information and icons on the page, checking the display of information by the current confirmation method, checking the transition to a new window when clicking on the current confirmation method, checking autocomplete and reflecting the current phone number, checking the string “ Phone number”, checking the “Name” line, checking if information has been changed after clicking the “Save” button, checking if information has been deleted after clicking the “Delete” button. Checking the opening of the tab when you click “Google Authenticator”, checking the link to the instruction, checking activation when clicking the “Activate” button, checking SMS confirmation. Checking the opening in a new section by clicking on the “Phone number” link, checking if the fields are filled in, checking if the information is saved using the “Save” button, checking if the fields are required.
+* Checking the “Login History” section: checking the transition, displaying correct information about the login history in the columns “Time/IP-Address/Location by IP/Login Type/Device/Client Name”, checking tooltips, checking the expansion of additional information when clicking on the line “ Show more".
+
+2. Subsection “Internet-bank settings”:
+* Events Calendar tab check: Checking the transition, Checking the correct display of information and icons, Checking the correct QR code, Checking the transition to the Apple store when clicking on the link “QR Code Reader by Scan” and clicking on the icon, Checking the correct link for Android, tooltip check.
+* Checking the “Connection to Public Services” tab: checking the transition, checking the correct display of information and pictures, checking the transition via the link to the website of the Public Services, checking the transition by the “Send request” button to an additional tab, checking tooltips, checking the correct full name and passport data, checking the correct phone number and drop-down list, checking the correctness of information in the SNILS line, checking the SNILS line, checking the sending of a request using the “Send request” button and changing data.
+* Checking the “Fast Payment System” tab: checking the transition, checking the correct display of information and icons, checking tooltips, checking the correct profile phone number, checking the drop-down list in the “Account account” line, checking the radio button “Install BSPB ..”, checking opening in additional PDF file tab when clicking on the “Terms of Service” link, checking the activation of the “Save” button when clicking the radio button, checking the transition to a new window for saving information when clicking the “Save” button, checking whether information is saved after entering the code and clicking the “Confirm” button , checking the opening of a new window when the “Disable” button is clicked, checking the closing of the window when the “Cancel” button is clicked, checking the saving of information when the “Confirm” button is clicked.
+* Checking the “Visa Payment System” tab: checking the transition, checking the correct display of information and icons, checking the presence of an informational message, checking the tooltip, checking the opening of an additional window when the “Disable” button is pressed, checking the disconnection when clicking the “Disable” button, checking the closing of the window when clicking on the “Cancel” button
+
+![unnamed](https://user-images.githubusercontent.com/99758112/234025935-b4066897-3951-4f9c-9e22-d11248f376a2.png)
+
+## Section “Messages”:
+* Checking the “All” tab: checking the transition, checking the display and correctness of information and icons, checking the opening and transitions to messages, checking the return to the section using the “Correspondence with the bank” button, checking the output of the message to print when pressing the “Printer” button, checking the creation new message when you click the “New message” button, check the drop-down list in the “Subject” line, check the writing of a new message, check the file upload to the message, check the return to the previous section when you click the “Back” button, check the sending of the message when you click the “Send” button ”, checking that the message is saved to the “Drafts” folder when the “Save” button is pressed. Checking the creation of a new statement when clicking the "New Statement" button, checking the drop-down list in the "Subject" line, checking the writing of a new message, checking the upload of a file to the message, checking the return to the previous section when clicking the "Back" button, checking whether the message was sent when clicking the button “Submitting”, checking if the message is saved to the “Drafts” folder when the “Save” button is clicked. Checking that messages have been read by clicking the "Mark as read" button
+* Checking the "Messages" tab: see the "All" subsection
+* Checking the "Statements" tab: see the "All" subsection
+* Checking the “Drafts” tab: see the subsection “All”
+
+## Section “Personal offers”:
+* Checking the transition to a section
+* Checking the correct display of pictures and information
+* Checking click-throughs to personal offers, checking the correctness of information and pictures, checking the presence of an informational message, checking strings and tooltips, checking the functionality of hyperlinks, checking the labeling of radio buttons, checking sending information, checking settings
+* Hyperlink check
+
+## Section “Contacts”:
+* Checking the opening of a new window with bank contacts
+* Checking for correct contact details
+* Checking the creation of an outgoing call when clicking on phone numbers
+* Checking the link to the bank's website
+* Checking if the compose window opens when email is clicked
+* Checking the display of the bank's social networks, checking the transition to them when clicked
+* Checking the transition to the tab for creating a new message when clicking on the “New message” button - see the checks in the “Messages” section
+
+## Section "Exit":
+* Correct display of the “Cross” icon
+* Bank exit on click
