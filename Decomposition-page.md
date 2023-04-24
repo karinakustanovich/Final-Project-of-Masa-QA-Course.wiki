@@ -140,3 +140,6 @@
 * Checking information about past transfer requests.
 * Checking the “Share Link” button - opening the “Share Link” message in an additional window, checking information, checking the formation of a correct link, checking the link string, checking the clickability of social networks and mail icons and the possibility of sending a link correctly, checking the “Generate QR code” button and save the code.
 * Checking the “Basket” button - opening the message “Are you sure?” in an additional window, clickability of the “Yes / No” buttons, closing the message by clicking the “No” button, deleting from the list by clicking the “Yes” button.
+
+![image](https://user-images.githubusercontent.com/99758112/234020577-c500aa73-76ef-42f5-9ec1-708fe3e0d8fe.png)
+
