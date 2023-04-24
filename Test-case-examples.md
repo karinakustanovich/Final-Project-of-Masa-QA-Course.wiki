@@ -1,6 +1,6 @@
 ## Environment:
 
-### All tests were made in [TestGear](https://test-gear.io/)
+All tests were made in [TestGear](https://test-gear.io/)
 
 ## Test case examples: 
 
