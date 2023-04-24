@@ -22,3 +22,10 @@ All tests were made in [TestGear](https://test-gear.io/)
 ![18](https://user-images.githubusercontent.com/99758112/234006883-8563cd5e-1d35-4ff0-97e1-439c7c5833ed.PNG)
 ![19](https://user-images.githubusercontent.com/99758112/234006890-6d5c23fb-47cc-474b-8bcb-d15c26c03c90.PNG)
 ![20](https://user-images.githubusercontent.com/99758112/234006892-b47e537e-30ee-47c5-8d81-81742428f70b.PNG)
+
+## E2E, regression test case: 
+![21](https://user-images.githubusercontent.com/99758112/234008375-e893aa48-6dfa-4344-80a4-2bf5ef37dd53.PNG)
+![22](https://user-images.githubusercontent.com/99758112/234008379-7d84caec-fb18-475a-b9aa-4938e160da7c.PNG)
+![23](https://user-images.githubusercontent.com/99758112/234008382-8116b7c4-d25f-40d1-9364-9d6fc8842149.PNG)
+![24](https://user-images.githubusercontent.com/99758112/234008383-d50b8a88-f20e-4d95-9bde-1db8ece98cac.PNG)
+
