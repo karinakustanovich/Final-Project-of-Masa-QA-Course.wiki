@@ -13,7 +13,7 @@ Welcome to the Final-Project-of-Masa-QA-Course wiki!
 
 List of functions and components is presented: [Decomposition page](https://github.com/karinakustanovich/Final-Project-of-Masa-QA-Course/wiki/Decomposition-page)
 
-## Types of testing:
+## Types of testing (3 most important):
 
 * Functional
 * GUI (Security in genuine bank website)
